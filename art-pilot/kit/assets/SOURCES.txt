@@ -1,0 +1,10 @@
+Models for blender_kit.asset(): geometry only (materials, textures and the pot's dirt mesh dropped), exported as .glb from the 1k glTF.
+
+ceramic_vase_01.glb   Poly Haven "Ceramic Vase 01", https://polyhaven.com/a/ceramic_vase_01, CC0
+desk_lamp_arm_01.glb  Poly Haven "Desk Lamp Arm 01", https://polyhaven.com/a/desk_lamp_arm_01, CC0
+potted_plant_02.glb   Poly Haven "Potted Plant 02", https://polyhaven.com/a/potted_plant_02, CC0
+potted_plant_01.glb   Poly Haven "Potted Plant 01", https://polyhaven.com/a/potted_plant_01, CC0 (pebbles dropped too)
+lifebuoy.glb          Poly Haven "Lifebuoy", https://polyhaven.com/a/lifebuoy, CC0
+plastic_crate_02.glb  Poly Haven "Plastic Crate 02", https://polyhaven.com/a/plastic_crate_02, CC0
+modern_arm_chair_01.glb  Poly Haven "Modern Arm Chair 01", https://polyhaven.com/a/modern_arm_chair_01, CC0
+modern_coffee_table_01.glb  Poly Haven "Modern Coffee Table 01", https://polyhaven.com/a/modern_coffee_table_01, CC0

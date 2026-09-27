@@ -27,3 +27,7 @@ vite.config.ts.timestamp-*
 # Local worktrees and Python caches
 /.worktrees
 __pycache__/
+
+# art-pilot renders rebuild from the scene code (storyboard.py, shoot.mjs)
+art-pilot/**/shots/
+art-pilot/**/storyboard-*.png

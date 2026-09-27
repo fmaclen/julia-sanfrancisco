@@ -1,0 +1,23 @@
+{
+ "role": "Ambassador",
+ "paintings": {
+  "east-asia": {
+   "pose": "hands-behind",
+   "look": "camera",
+   "camera": "right",
+   "seat": 815
+  },
+  "south-asia": {
+   "pose": "file-pull",
+   "look": "camera",
+   "camera": "corner",
+   "seat": 867
+  },
+  "africa": {
+   "pose": "stairs-phone",
+   "look": "camera",
+   "camera": "left",
+   "seat": 887
+  }
+ }
+}

@@ -1,0 +1,13 @@
+ref: ../../kit/style-reference.png
+ref: storyboard-{theme}.png
+ref: storyboard-lines-{theme}.png
+
+Generate an image: a pixel-art scene for a detective adventure game. Three images are attached. The first is another scene from this game: match its style, above all how the woman is drawn: a simplified, cartoony face with clean shapes, a few bold shade steps and dark outlines. Match its pixel size and palette, but not its layout, its room, its light or its furniture. The second and third are the only guide to layout: a 3D render and the same view as line art. Follow them exactly: the camera looking straight ahead down an aisle between two rows of steel shelving, whose near ends run out of the picture at the left, right and top edges as a dark foreground; the curator seen exactly side-on beyond them; the floor tiles; and the position, size and shape of every object. Draw real, finished things in their place; the render's plain colours and the line art's black lines are not part of the picture. Draw only what the storyboard shows.
+
+Light: warm afternoon daylight comes from a skylight out of view above and falls softly across the open floor where she stands. The lamp hanging over the work table is on, lighting the table top and her hands. The near shelves are a little darker than the work area. The curator is a little better lit than the room, never spotlit. Pixel art has no depth of field: every part of the picture, near and far, is drawn equally sharp on the same pixel grid.
+
+The wooden artist's mannequin marks the curator: draw her exactly where it stands, at its size, in its pose and looking where it looks, and acting as the theme below says. The grey cap on the mannequin's head is her hair; the white ball in its hands is her gloved hands and the red shape is the pot. Do not draw a mannequin or anything wooden. She is an ordinary working person: plain, weathered, not handsome or pretty, nothing smart or fashionable. No smile; eyes clearly drawn and expression readable.
+
+Scene: the collection store at the back of a small, old, present-day museum: a working room, not a gallery, and nothing is on display. She stands at a plain work table with grey steel legs; on it a grey foam pad, a magnifying glass on a small jointed stand, a notebook and pencil, a few tie-on paper tags and a small soft brush. Grey steel shelving along the back wall and in the aisle is packed with cardboard archive boxes, objects wrapped in white tissue and bubble wrap, a few clay pots and woven baskets, and rolled textiles on the lowest shelves. Behind her head a pinboard holds photographs and notes. No readable text, numbers or labels anywhere; the box labels are blank white cards.
+
+{theme}

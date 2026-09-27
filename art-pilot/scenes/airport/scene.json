@@ -1,0 +1,22 @@
+{
+ "paintings": {
+  "africa": {
+   "pose": "clipboard",
+   "look": "aside",
+   "camera": "left",
+   "seat": 872
+  },
+  "south-asia": {
+   "pose": "chin-on-hand",
+   "look": "camera",
+   "camera": "right",
+   "seat": 886
+  },
+  "latin-america": {
+   "pose": "suitcase-heave",
+   "look": "up",
+   "camera": "right",
+   "seat": 870
+  }
+ }
+}

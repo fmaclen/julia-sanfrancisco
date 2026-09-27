@@ -1,0 +1,23 @@
+{
+ "role": "Palace guard",
+ "paintings": {
+  "south-asia": {
+   "pose": "attention",
+   "look": "camera",
+   "camera": "frontal",
+   "seat": 878
+  },
+  "mediterranean": {
+   "pose": "square-papers",
+   "look": "camera",
+   "camera": "frontal",
+   "seat": 884
+  },
+  "east-asia": {
+   "pose": "noodles",
+   "look": "camera",
+   "camera": "corner",
+   "seat": 912
+  }
+ }
+}

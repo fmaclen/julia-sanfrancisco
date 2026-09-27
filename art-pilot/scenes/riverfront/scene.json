@@ -1,0 +1,21 @@
+{
+ "paintings": {
+  "northern-europe": {
+   "pose": "perch",
+   "look": "aside",
+   "camera": "frontal"
+  },
+  "mediterranean": {
+   "pose": "sack-shoulder",
+   "look": "camera",
+   "camera": "right",
+   "seat": 810
+  },
+  "south-asia": {
+   "pose": "wheel-look-round",
+   "look": "camera",
+   "camera": "corner",
+   "seat": 860
+  }
+ }
+}

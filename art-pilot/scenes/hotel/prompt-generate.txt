@@ -1,0 +1,13 @@
+ref: ../../kit/style-reference.png
+ref: storyboard-{theme}.png
+ref: storyboard-lines-{theme}.png
+
+Generate an image: a pixel-art scene for a detective adventure game. Three images are attached. The first is another scene from this game: match its style, above all how the woman is drawn: a simplified, cartoony face with clean shapes, a few bold shade steps and dark outlines. Match its pixel size and palette, but not its layout or its room. The second and third are the only guide to layout: a 3D render and the same view as line art. Follow them exactly: the camera, the perspective of the floor tiles and ceiling beams, and the position, size and shape of every object. Draw real, finished things in their place; the render's plain colours and the line art's black lines are not part of the picture.
+
+Light: warm late-afternoon sun from the upper left, through a window out of view, laying hard-edged patches of light barred by the window frames on the floor, the left wall and the front of the desk, exactly where the render puts them. Everything the sun misses sits in soft, even shade. Pixel art has no depth of field: every part of the picture, near and far, is drawn equally sharp on the same pixel grid.
+
+The wooden artist's mannequin marks the hotel manager: draw the manager exactly where it stands, at its size and in its pose, looking where it looks, and acting as the theme below says. Do not draw a mannequin or anything wooden. The manager is an ordinary working person: plain, weathered, not handsome or pretty, nothing smart or fashionable. No smile; eyes clearly drawn and expression readable.
+
+Scene: the reception of a small, old, present-day hotel. Nothing is seen through the window or the doorway; no readable text anywhere, the key tags and pigeonholes blank.
+
+{theme}

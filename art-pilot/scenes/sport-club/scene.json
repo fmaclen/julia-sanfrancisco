@@ -4,7 +4,20 @@
   "northern-europe": {
    "pose": "tea",
    "look": "camera",
-   "seat": 880
+   "camera": "left",
+   "seat": 862
+  },
+  "latin-america": {
+   "pose": "racket-hip",
+   "look": "aside",
+   "camera": "right",
+   "seat": 884
+  },
+  "africa": {
+   "pose": "polish",
+   "look": "camera",
+   "camera": "left",
+   "seat": 890
   }
  }
 }

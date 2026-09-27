@@ -1,0 +1,23 @@
+{
+ "role": "Harbor master",
+ "paintings": {
+  "latin-america": {
+   "pose": "helm-radio",
+   "look": "aside",
+   "camera": "frontal",
+   "seat": 910
+  },
+  "northern-europe": {
+   "pose": "sit-scrape",
+   "look": "up",
+   "camera": "right",
+   "seat": 850
+  },
+  "east-asia": {
+   "pose": "flashlight-flap",
+   "look": "aside",
+   "camera": "frontal",
+   "seat": 880
+  }
+ }
+}

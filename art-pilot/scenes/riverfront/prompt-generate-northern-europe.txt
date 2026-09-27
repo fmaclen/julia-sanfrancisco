@@ -1,0 +1,15 @@
+ref: ../../kit/style-reference.png
+ref: storyboard-{theme}.png
+ref: storyboard-lines-{theme}.png
+
+Generate an image: a pixel-art scene for a detective adventure game. Three images are attached. The first is another scene from this game: match its style: clean shapes, a few bold shade steps and dark outlines. Match its pixel size, palette and its level of fine detail and texture, but not its layout, its room, its light or its furniture. The second and third are the only guide to layout: a 3D render and the same view as line art. Follow them exactly: a close-up, the camera level with the bird's chest looking straight out to sea, the wooden rail running straight across the lower picture, the flat horizon crossing behind the bird's chest so its head is seen against plain sky; and the position, size and shape of every object, above all the parrot and the cracker in its beak. Draw real, finished things in their place; the render's plain colours, smooth blobs and the line art's black lines are not part of the picture. Draw only what the storyboard shows.
+
+Light: warm afternoon sun from the upper left, over the viewer's shoulder, under a clear pale sky; it lights the bird's front and the cracker, and the rail has a readable shadow side. The sea glitters with small warm highlights. The parrot is a little better lit than the rail, never spotlit. Pixel art has no depth of field: every part of the picture, near and far, is drawn equally sharp on the same pixel grid.
+
+The blue and gold model on the rail marks the parrot: draw a real blue-and-yellow macaw exactly there, at its size, in its pose and with its head turned as the model's is, and acting as the theme below says. Draw only one parrot, a real living bird with feathers, not a toy and not a cartoon. Its visible eye is clearly drawn, its pupil slid hard to the side.
+
+The cracker is the joke of the picture: a plain square saltine cracker, comically big, as wide as the parrot's head, held crosswise in the beak by the middle of its top edge, its face square to the viewer. It is pale golden with slightly browned edges and small docking holes pricked in neat rows. Inked on it in dark brown, clear and bold enough to read at a glance, is a treasure map: the wobbly outline of an island, a dotted path across it, and a small red X at the path's end. No letters, words, numbers or compass rose on it.
+
+Scene: the deck rail of an old wooden sailing ship at sea, present day. A thick weathered wooden cap rail, grey with sun and salt, runs across the picture on two turned wooden stanchions. Behind the parrot only open sea out to a flat, empty horizon, and clear sky. Nothing else is in the picture: no land, no coast, no boats or ships, no buildings, no birds, no clouds shaped like anything. No readable text, numbers, logos or emblems anywhere.
+
+{theme}

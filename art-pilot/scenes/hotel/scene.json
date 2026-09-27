@@ -1,0 +1,22 @@
+{
+ "role": "Hotel manager",
+ "paintings": {
+  "mediterranean": {
+   "pose": "lean",
+   "look": "aside",
+   "seat": 905,
+   "camera": "right"
+  },
+  "africa": {
+   "pose": "trolley",
+   "look": "camera",
+   "camera": "corner"
+  },
+  "latin-america": {
+   "pose": "newspaper",
+   "look": "camera",
+   "camera": "corner",
+   "seat": 846
+  }
+ }
+}

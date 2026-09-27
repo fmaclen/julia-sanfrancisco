@@ -1,0 +1,22 @@
+{
+ "paintings": {
+  "latin-america": {
+   "pose": "steeple-lean-back",
+   "look": "camera",
+   "camera": "corner",
+   "seat": 888
+  },
+  "mediterranean": {
+   "pose": "count-notes",
+   "look": "down",
+   "camera": "left",
+   "seat": 892
+  },
+  "africa": {
+   "pose": "slouch-toothpick",
+   "look": "camera",
+   "camera": "left",
+   "seat": 1000
+  }
+ }
+}

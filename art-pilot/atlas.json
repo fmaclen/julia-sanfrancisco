@@ -1,0 +1,25 @@
+{
+  "regions": {
+    "northern-europe": "Northern Europe",
+    "mediterranean": "Mediterranean",
+    "latin-america": "Latin America",
+    "east-asia": "East Asia",
+    "south-asia": "South Asia",
+    "africa": "Africa"
+  },
+  "scenes": { "marketplace": "market" },
+  "places": {
+    "airport": { "latin-america": "Baggage clerk", "south-asia": "Flight attendant", "africa": "Pilot" },
+    "bank": { "mediterranean": "Teller", "latin-america": "Vice president", "africa": "Bank guard" },
+    "foreign-ministry": { "east-asia": "Ambassador", "south-asia": "Under secretary", "africa": "Attache" },
+    "harbor": { "northern-europe": "Sailor", "latin-america": "Harbor master", "east-asia": "Customs officer" },
+    "hotel": { "mediterranean": "Hotel manager", "latin-america": "House detective", "africa": "Bellhop" },
+    "library": { "mediterranean": "Archivist", "east-asia": "Circulation clerk", "south-asia": "Reference librarian" },
+    "marketplace": { "northern-europe": "Urchin", "latin-america": "Hawker", "east-asia": "Street merchant" },
+    "museum": { "northern-europe": "Docent", "mediterranean": "Museum guard", "africa": "Curator" },
+    "palace": { "mediterranean": "Privy councillor", "east-asia": "Soldier", "south-asia": "Palace guard" },
+    "riverfront": { "northern-europe": "Sailors parrot", "mediterranean": "Stevedore", "south-asia": "Tugboat captain" },
+    "sport-club": { "northern-europe": "Waiter", "latin-america": "Tennis pro", "africa": "Bartender" },
+    "stock-exchange": { "northern-europe": "Trader", "east-asia": "Messenger", "south-asia": "Analyst" }
+  }
+}

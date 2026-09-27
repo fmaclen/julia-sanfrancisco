@@ -2,10 +2,13 @@
 
 The painting is 1768 x 890 and fills the window's height at its natural size, centred on the witness. Measured from
 real screens:
-  - modern phones (iPhone 15 and up) see a strip about 410 px wide round the witness; an iPhone SE about 500 px
+  - modern phones (iPhone 15 to 18) see a strip about 410 px wide round the witness; an iPhone SE about 500 px
   - the top bar covers down to y 117; subtitles start at y 587 on desktop; the nav starts at y 770
 So the witness and whatever says what the place is must sit in the safe box, x 689-1079, y 125-580, with the
-witness centred on x 884.
+witness centred on x 884. Vertically the witness is centred in the clear band between the top bar's foot and the
+subtitle's head (y 104-632 on desktop, 84-681 on an iPhone SE, 64-730 on an iPhone 18), not hanging off its foot.
+`shoot.mjs <place> <theme> board` frames the storyboard in the game's HUD on all three screens and draws that band
+and its middle, read from the live HUD.
 
 World coordinates: x to the right, y up, z away from the camera, in metres.
 """
@@ -13,7 +16,7 @@ import math
 
 W, H = 1768, 890
 SAFE = (689, 125, 1079, 580)
-PHONE = (679, 1089)           # iPhone 15 and up
+PHONE = (679, 1089)           # iPhone 15 to 18
 SE = (634, 1134)              # iPhone SE
 DESK = (93, 1675)             # 1080p desktop
 TOPBAR, SUBS = 117, 587
@@ -45,8 +48,12 @@ class Cam:
 def _fonts():
     # PIL is imported here, not at the top, so Blender's Python can import this module for the frame and camera
     from PIL import ImageFont
-    return (ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf', 22),
-            ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf', 18))
+    # macOS ships Arial under the Supplemental folder; Windows names it arial.ttf in its Fonts folder
+    try:
+        ImageFont.truetype(name := '/System/Library/Fonts/Supplemental/Arial.ttf', 22)
+    except OSError:
+        name = 'arial.ttf'
+    return ImageFont.truetype(name, 22), ImageFont.truetype(name, 18)
 
 
 def zones(im):

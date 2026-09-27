@@ -1,0 +1,23 @@
+{
+ "role": "Curator",
+ "paintings": {
+  "africa": {
+   "pose": "hold",
+   "look": "down",
+   "camera": "frontal",
+   "seat": 800
+  },
+  "mediterranean": {
+   "pose": "wall-phone",
+   "look": "down",
+   "camera": "right",
+   "seat": 825
+  },
+  "northern-europe": {
+   "pose": "point-up",
+   "look": "camera",
+   "camera": "right",
+   "seat": 864
+  }
+ }
+}

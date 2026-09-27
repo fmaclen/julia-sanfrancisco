@@ -419,8 +419,9 @@
     }),
     'menu-in-plate': () => ({ bg: scene('', '', 0, 'cairo-day-wide.webp'), top: topBar('Cairo', 'Tue 3:00 pm', { menuIn: true }), stage: '', ...nav() }),
     postcard: () => ({
-      bg: scene('', '', 0, 'cairo-day-wide.webp'), top: CAIRO(),
-      stage: `<section class="panel"><p>Cairo, Egypt's sprawling capital on the Nile, where the Pyramids of Giza stand just outside the city.</p></section>`,
+      // A city painting from art-pilot/cities: ?src=&city=&blurb=
+      bg: scene('', '', 0, params.get('src') || 'cairo-day-wide.webp'), top: params.has('city') ? topBar(params.get('city'), 'Tue 3:00 pm') : CAIRO(),
+      stage: `<section class="panel"><p>${params.get('blurb') || "Cairo, Egypt's sprawling capital on the Nile, where the Pyramids of Giza stand just outside the city."}</p></section>`,
       slot: `<button class="btn dark center">Investigate</button>`,
     }),
     'postcard-long': () => ({

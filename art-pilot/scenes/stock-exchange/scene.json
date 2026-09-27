@@ -1,0 +1,22 @@
+{
+ "role": "Trader",
+ "paintings": {
+  "northern-europe": {
+   "pose": "seated-over-shoulder",
+   "look": "camera",
+   "camera": "left"
+  },
+  "east-asia": {
+   "pose": "clutch",
+   "look": "camera",
+   "camera": "frontal",
+   "seat": 875
+  },
+  "south-asia": {
+   "pose": "turn-from-screens",
+   "look": "camera",
+   "camera": "right",
+   "seat": 935
+  }
+ }
+}

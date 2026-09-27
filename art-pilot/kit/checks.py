@@ -25,7 +25,7 @@ from scipy import ndimage
 from snap import BLOCK
 
 ROOT = Path(__file__).resolve().parents[1]
-SCREENS = {'iPhone SE': (375, 667), 'iPhone 15': (393, 852), '1080p desktop': (1920, 1080)}
+SCREENS = {'iPhone SE': (375, 667), 'iPhone 18': (402, 874), '1080p desktop': (1920, 1080)}
 
 
 def sharpness(a, top, bottom):

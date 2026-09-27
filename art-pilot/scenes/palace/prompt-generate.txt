@@ -1,0 +1,13 @@
+ref: ../../kit/style-reference.png
+ref: storyboard-{theme}.png
+ref: storyboard-lines-{theme}.png
+
+Generate an image: a pixel-art scene for a detective adventure game. Three images are attached. The first is another scene from this game: match its style, above all how the woman is drawn: a simplified, cartoony face with clean shapes, a few bold shade steps and dark outlines. Match its pixel size and palette, but not its layout, its room, its light or its furniture. The second and third are the only guide to layout: a 3D render and the same view as line art. Follow them exactly: the flat, front-on camera, the symmetry of left and right, the paving lines running to one point behind the guard, and the position, size and shape of every object. Draw real, finished things in their place; the render's plain colours and the line art's black lines are not part of the picture. Draw only what the storyboard shows.
+
+Light: bright overcast daylight, even and soft, with gentle shade under the eave, in the niches and under each object, and no hard cast shadows or patches of sunlight anywhere. The paving is dry. No sky is visible. Pixel art has no depth of field: every part of the picture, near and far, is drawn equally sharp on the same pixel grid.
+
+The wooden artist's mannequin marks the palace guard: draw the guard exactly where it stands, at its size and in its pose, looking where it looks, and acting as the theme below says. Do not draw a mannequin or anything wooden. The guard is an ordinary working person: plain, weathered, not handsome or pretty. No smile; eyes clearly drawn and expression readable.
+
+Scene: the gate of an old palace, present day, seen from the forecourt steps. No readable text, emblem or crest anywhere.
+
+{theme}

@@ -1,0 +1,22 @@
+{
+ "paintings": {
+  "east-asia": {
+   "pose": "check-in",
+   "look": "down",
+   "camera": "left",
+   "seat": 895
+  },
+  "south-asia": {
+   "pose": "lean",
+   "look": "camera",
+   "camera": "corner",
+   "seat": 905
+  },
+  "mediterranean": {
+   "pose": "ladder-pull",
+   "look": "down",
+   "camera": "frontal",
+   "seat": 800
+  }
+ }
+}

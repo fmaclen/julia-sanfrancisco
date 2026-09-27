@@ -6,12 +6,15 @@ crates, a sack, a hand truck. Produce hangs from his canopy in uneven clusters, 
 pieces inside the phone strip are the cluster on his left and one bag of onions on his right.
 
 Rendered per theme by ../../kit/storyboard.py: the theme's acting beat in scene.json picks the witness's pose and
-where they look; everything else is the same for every theme.
+where they look; everything else is the same for every theme. The northern-europe theme is its own set, the urchin
+behind a stall in a covered market hall: hall.py. The latin-america theme is the hawker at her street food cart
+against a brick wall: cart.py.
 """
 import json
 import math
 import os
 import random
+import runpy
 import sys
 from pathlib import Path
 
@@ -19,6 +22,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'kit'))
 import blender_kit as k  # noqa: E402
 from blender_kit import box, crate, rnd  # noqa: E402
 from frame import Cam  # noqa: E402
+
+if os.environ['THEME'] == 'northern-europe':  # the urchin behind a stall in a covered market hall: its own set
+    runpy.run_path(str(Path(__file__).with_name('hall.py')))
+    sys.exit()
+if os.environ['THEME'] == 'latin-america':    # the hawker at her street food cart against a brick wall: its own set
+    runpy.run_path(str(Path(__file__).with_name('cart.py')))
+    sys.exit()
 
 CAM = Cam(yaw=35)
 k.start(21)

@@ -9,12 +9,25 @@
   "east-asia": {
    "seat": 935,
    "pose": "neck",
-   "look": "aside"
+   "look": "aside",
+   "camera": "right"
   },
   "africa": {
    "pose": "arms-crossed",
    "look": "camera",
    "seat": 830
+  },
+  "northern-europe": {
+   "pose": "crates-knee-up",
+   "look": "camera",
+   "camera": "left",
+   "seat": 870
+  },
+  "latin-america": {
+   "pose": "griddle-tongs",
+   "look": "camera",
+   "camera": "left",
+   "seat": 945
   }
  }
 }
